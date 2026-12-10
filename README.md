@@ -1,28 +1,26 @@
-Abdiqeys 
+# Abdiqeys
 
-# 💫 About Me:
-🔭 I'm currently working on: a Netflix landing page clone (HTML, CSS)<br>👯 I'm looking to collaborate on: beginner-friendly frontend projects<br>🤝 I'm looking for help with: React and responsive layouts<br>🌱 I'm currently learning: React<br>💬 Ask me about: HTML, CSS, JavaScript<br>⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!
+## 💫 About Me:
 
+🔭 I'm currently working on: a Netflix landing page clone (HTML, CSS)<br>
+👯 I'm looking to collaborate on: beginner-friendly frontend projects<br>
+🤝 I'm looking for help with: React and responsive layouts<br>
+🌱 I'm currently learning: React<br>
+💬 Ask me about: HTML, CSS, JavaScript<br>
+⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Abdiqeys9) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Abdiqeysmohamed07@icloud.com) 
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_LINK)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Abdiqeys Mohamed&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Abdiqeys Mohamed&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abdiqeys Mohamed&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 💻 Tech Stack:
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abdiqeys Mohamed&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 📊 GitHub Stats:
 
----
-[![](https://komarev.com/ghpvc/?username=Abdiqeys Mohamed&icon=0&color=0)](https://visitcount.itsvg.in)
+![Stats](https://
