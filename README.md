@@ -1,7 +1,7 @@
 Abdiqeys Mohamed
 
 # 💫 About Me:
-🔭 I'm currently working on: a Netflix landing page clone (HTML, CSS, Tailwind)<br>👯 I'm looking to collaborate on: beginner-friendly frontend projects<br>🤝 I'm looking for help with: JavaScript (DOM manipulation) and responsive layouts<br>🌱 I'm currently learning: JavaScript<br>💬 Ask me about: HTML, CSS, Tailwind<br>⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!
+🔭 I'm currently working on: a Netflix landing page clone (HTML, CSS, Tailwind)<br>👯 I'm looking to collaborate on: beginner-friendly frontend projects<br>🤝 I'm looking for help with: JavaScript (DOM manipulation) and responsive layouts<br>🌱 I'm currently learning: JavaScript<br>💬 Ask me about: HTML AND CSS<br>⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!
 
 
 ## 🌐 Socials:
@@ -16,9 +16,7 @@ Abdiqeys Mohamed
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 
 ## 🏆 GitHub Trophies
