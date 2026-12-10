@@ -23,4 +23,18 @@
 
 ## 📊 GitHub Stats:
 
-![Stats](https://
+![Stats](https://github-readme-stats.shion.dev/api?username=PlutoSparK&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Streak](https://streak-stats.demolab.com/?user=PlutoSparK&theme=dark&hide_border=false)
+![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=PlutoSparK&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=PlutoSparK&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
+
+## ✍️ Random Dev Quote
+
+> *"Debugging is like being the detective in a crime movie where you are also the murderer."*
+
+---
+
+![Visitors](https://komarev.com/ghpvc/?username=PlutoSparK&icon=0&color=0)
