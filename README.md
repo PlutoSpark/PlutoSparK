@@ -2,12 +2,12 @@
 
 ## 💫 About Me:
 
-🔭 I'm currently working on: a Netflix landing page clone (HTML, CSS)<br>
-👯 I'm looking to collaborate on: beginner-friendly frontend projects<br>
-🤝 I'm looking for help with: React and responsive layouts<br>
+📍 Based in: Sweden<br>
+🔭 I'm currently working on: a project with HTML, CSS and JavaScript<br>
 🌱 I'm currently learning: React<br>
 💬 Ask me about: HTML, CSS, JavaScript<br>
 ⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!
+📫 Reach me: through the Email badge below<br>
 
 ## 🌐 Socials:
 
