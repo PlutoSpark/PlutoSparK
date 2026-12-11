@@ -6,7 +6,7 @@
 🔭 I'm currently working on: a project with HTML, CSS and JavaScript<br>
 🌱 I'm currently learning: React<br>
 💬 Ask me about: HTML, CSS, JavaScript<br>
-⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!
+⚡ Fun fact about me is I code on my phone like a ninja 🥷📱 No laptop needed!<br>
 📫 Reach me: through the Email badge below<br>
 
 ## 🌐 Socials:
